@@ -328,7 +328,7 @@ Use this order when presenting or demoing the app:
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin)](https://linkedin.com/in/aryan-shirke)
 [![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=flat-square&logo=github)](https://github.com/hiborn4)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-C1FF71?style=flat-square)](https://aryanshirke.me)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-C1FF71?style=flat-square)](https://aryanshirke.com)
 
 > *Available for Flutter, mobile AI, and full-stack freelance projects.*
 
